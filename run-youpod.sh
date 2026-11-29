@@ -14,7 +14,7 @@ mkdir -p "$PROJECT_DIR/logs"
 echo "=== YouPod自動実行開始: $(date '+%Y-%m-%d %H:%M:%S') ===" >> "$LOG_FILE"
 
 # PATH環境変数を設定（npm, nodeが見つかるように）
-export PATH="/usr/local/bin:/opt/homebrew/bin:/usr/bin:/bin:$PATH"
+export PATH="$HOME/.local/share/mise/shims:/usr/local/bin:/opt/homebrew/bin:/usr/bin:/bin:$PATH"
 
 # プロジェクトディレクトリに移動
 cd "$PROJECT_DIR" || {
