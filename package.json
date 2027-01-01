@@ -24,7 +24,7 @@
     "fast-xml-parser": "^5.12.2",
     "fs-extra": "^11.4.1",
     "js-yaml": "^5.6.2",
-    "xmlbuilder2": "^4.0.3"
+    "xmlbuilder2": "^5.1.5"
   },
   "devDependencies": {
     "@types/fs-extra": "^11.0.4",
